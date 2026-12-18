@@ -1,5 +1,7 @@
 # Corn Kidz 64 Cheat Table
 
+[![VirusTotal: 0/60 detections](https://img.shields.io/badge/VirusTotal-0%2F60%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33)
+
 Unofficial community project for local single-player experimentation. AI-assisted development. **First public version v0.9.2: maintainer-tested table, unchanged.**
 
 The actual table is readable XML with embedded Lua. No trainer executable is distributed. See [security review](docs/SECURITY_AUDIT.md) and [test status](docs/TEST_REPORT.md).
@@ -43,4 +45,4 @@ Compatibility with the current game and Cheat Engine is not independently establ
 [Download the CT file](https://raw.githubusercontent.com/Tormilet/CornKidz64-CheatTable/main/CornKidz64_Enhanced_v0.9.2.CT). The maintainer reports prior gameplay testing and approves publication. Independent runtime verification remains pending. A VirusTotal report link is available below. See the security review for known limitations.
 
 ## VirusTotal report
-[View the report for the published SHA-256](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33). The maintainer supplied this link; the detection count has not been independently verified here. Antivirus results do not guarantee safety.
+[View the report for the published SHA-256](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33). The maintainer-provided screenshot dated December 18, 2026 shows 0/60 detections for the matching SHA-256. The live report was not independently retrieved. Antivirus results do not guarantee safety.
