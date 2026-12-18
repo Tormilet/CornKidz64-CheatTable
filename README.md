@@ -1,8 +1,10 @@
 # Corn Kidz 64 Cheat Table
 
+**AI disclosure: This project was developed with extensive use of artificial intelligence, including code generation, technical analysis, debugging and documentation. The maintainer has tested the table in-game and takes responsibility for its publication.**
+
 [![VirusTotal: 0/60 detections](https://img.shields.io/badge/VirusTotal-0%2F60%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33)
 
-Unofficial community project for local single-player experimentation. AI-assisted development. **First public version v0.9.2: maintainer-tested table, unchanged.**
+Unofficial community project for local single-player experimentation. **First public version v0.9.2: maintainer-tested table, unchanged.**
 
 The actual table is readable XML with embedded Lua. No trainer executable is distributed. See [security review](docs/SECURITY_AUDIT.md) and [test status](docs/TEST_REPORT.md).
 
