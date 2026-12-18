@@ -1,6 +1,6 @@
 # Corn Kidz 64 Cheat Table
 
-Unofficial community project for local single-player experimentation. AI-assisted development. **Public version 1.0.0: maintainer-tested original v0.9.2 table, unchanged. The internal version label remains v0.9.2.**
+Unofficial community project for local single-player experimentation. AI-assisted development. **First public version v0.9.2: maintainer-tested table, unchanged.**
 
 The actual table is readable XML with embedded Lua. No trainer executable is distributed. See [security review](docs/SECURITY_AUDIT.md) and [test status](docs/TEST_REPORT.md).
 
