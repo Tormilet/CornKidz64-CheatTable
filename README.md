@@ -43,8 +43,13 @@ Compare `Get-FileHash .\CornKidz64_Enhanced_v0.9.2.CT -Algorithm SHA256` in Powe
 
 Compatibility with the current game and Cheat Engine is not independently established in this review. No affiliation with the developer or Valve. License pending author/provenance confirmation; public source visibility alone is not an open-source license.
 
-## Download
-[Download the CT file](https://raw.githubusercontent.com/Tormilet/CornKidz64-CheatTable/main/CornKidz64_Enhanced_v0.9.2.CT). The maintainer reports prior gameplay testing and approves publication. Independent runtime verification remains pending. A VirusTotal report link is available below. See the security review for known limitations.
+## Releases
+
+[![GitHub release](https://img.shields.io/github/v/release/Tormilet/CornKidz64-CheatTable?label=Latest%20release)](https://github.com/Tormilet/CornKidz64-CheatTable/releases/latest)
+
+Visit the [latest release](https://github.com/Tormilet/CornKidz64-CheatTable/releases/latest) for the ready-to-use `.CT` file, SHA-256 checksum and release notes. Previous versions are available in the [release history](https://github.com/Tormilet/CornKidz64-CheatTable/releases).
+
+The maintainer reports prior gameplay testing and approves publication. Independent runtime verification remains pending. See the security review for known limitations.
 
 ## VirusTotal report
 [View the report for the published SHA-256](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33). The maintainer-provided screenshot dated December 18, 2026 shows 0/60 detections for the matching SHA-256. The live report was not independently retrieved. Antivirus results do not guarantee safety.
