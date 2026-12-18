@@ -47,7 +47,7 @@ Compatibility with the current game and Cheat Engine is not independently establ
 
 [![GitHub release](https://img.shields.io/github/v/release/Tormilet/CornKidz64-CheatTable?label=Latest%20release)](https://github.com/Tormilet/CornKidz64-CheatTable/releases/latest)
 
-Visit the [latest release](https://github.com/Tormilet/CornKidz64-CheatTable/releases/latest) for the ready-to-use `.CT` file, SHA-256 checksum and release notes. Previous versions are available in the [release history](https://github.com/Tormilet/CornKidz64-CheatTable/releases).
+Visit the [latest release](https://github.com/Tormilet/CornKidz64-CheatTable/releases/latest) for the ready-to-use `.CT` file, SHA-256 checksum and release notes.
 
 The maintainer reports prior gameplay testing and approves publication. Independent runtime verification remains pending. See the security review for known limitations.
 
