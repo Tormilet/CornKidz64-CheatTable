@@ -12,3 +12,6 @@ Intentional sensitive operations: openProcess targets Corn Kidz 64.exe by name; 
 - Runtime behavior, dependency trust, network/process monitoring and antivirus scan not tested here. No claim of 100% safety.
 
 No scripts executed during review. Original table preserved byte-for-byte; no untested fixes silently introduced.
+
+## VirusTotal report
+[View the report for the published SHA-256](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33). The maintainer supplied this link; the detection count has not been independently verified here. Antivirus results do not guarantee safety.
