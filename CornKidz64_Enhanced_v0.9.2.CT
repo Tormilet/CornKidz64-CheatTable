@@ -1,0 +1,649 @@
+<?xml version='1.0' encoding='utf-8'?>
+<CheatTable CheatEngineTableVersion="45">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>1</ID>
+      <Description>"Corn Kidz 64  v0.9.2  |  Enable after loading a save"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <Options moHideChildren="1" moDeactivateChildrenAsWell="1" />
+      <CheatEntries>
+        <CheatEntry>
+          <ID>2</ID>
+          <Description>"Player"</Description>
+          <Color>98632B</Color>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>5</ID>
+              <Description>"God Mode (Infinite Health)"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then error('Activate Mono first') end
+CK64.flags.god=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if CK64 then CK64.flags.god=nil end
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>4</ID>
+              <Description>"Infinite Oxygen"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then error('Activate Mono first') end
+CK64.flags.air=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if CK64 then CK64.flags.air=nil end
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>8</ID>
+          <Description>"Movement"</Description>
+          <Color>98632B</Color>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>9</ID>
+              <Description>"Infinite Air Jumps"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(CK64,'Activate Mono first')
+CK64.jump('airjump',true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then return end
+CK64.jump('airjump',false)
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>10</ID>
+              <Description>"Jump Impulse Multiplier (0.5x - 3x)"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(CK64,'Activate Mono first')
+CK64.jump('height',true)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then return end
+CK64.jump('height',false)
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>15</ID>
+          <Description>"Collectibles &amp; Upgrades"</Description>
+          <Color>98632B</Color>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>16</ID>
+              <Description>"Edit XP (0-360)"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(CK64,'Activate Mono first')
+CK64.edit(16)
+CK64.completed[16]=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then return end
+
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>17</ID>
+              <Description>"Edit Void Screws (0-11)"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(CK64,'Activate Mono first')
+CK64.edit(17)
+CK64.completed[17]=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then return end
+
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>18</ID>
+              <Description>"Edit Health Caps (0-5)"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(CK64,'Activate Mono first')
+CK64.edit(18)
+CK64.completed[18]=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then return end
+
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>27</ID>
+          <Description>"Progress &amp; Statistics"</Description>
+          <Color>98632B</Color>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>19</ID>
+              <Description>"Edit Level (1-6)"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(CK64,'Activate Mono first')
+CK64.edit(19)
+CK64.completed[19]=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then return end
+
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>20</ID>
+              <Description>"Edit Total Deaths (0-99999)"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(CK64,'Activate Mono first')
+CK64.edit(20)
+CK64.completed[20]=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then return end
+
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>21</ID>
+          <Description>"Play Time"</Description>
+          <Color>98632B</Color>
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>23</ID>
+              <Description>"Freeze Game Time"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then error('Activate Mono first') end
+CK64.flags.time=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if CK64 then CK64.flags.time=nil end
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>26</ID>
+              <Description>"Edit Game Time (HH:MM:SS)"</Description>
+              <VariableType>Auto Assembler Script</VariableType>
+              <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+assert(CK64,'Activate Mono first')
+CK64.editTime()
+CK64.completed[26]=true
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if not CK64 then return end
+
+{$asm}
+</AssemblerScript>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+      </CheatEntries>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+if CK64 then error('Already active') end
+local pid=getProcessIDFromProcessName('Corn Kidz 64.exe')
+if not pid then error('Start Corn Kidz 64 first') end
+openProcess(pid)
+if not targetIs64Bit() then error('Expected 64-bit game') end
+local base=LaunchMonoDataCollector()
+if not base or base==0 then error('Mono initialization failed') end
+local C={flags={},offsets={},pid=pid}
+local classes={}
+for _,a in ipairs(mono_enumAssemblies() or {}) do
+ local img=mono_getImageFromAssembly(a)
+ if (mono_image_get_name(img) or ''):lower():find('assembly%-csharp') then
+  for _,c in ipairs(mono_image_enumClasses(img) or {}) do
+   local n=c.classname or c.name
+   if n=='GameCtrl' or n=='Data' or n=='PlayerCtrl' then classes[n]=c.class end
+  end
+ end
+end
+for _,n in ipairs({'GameCtrl','Data','PlayerCtrl'}) do
+ if not classes[n] then error('Missing class '..n) end
+ C.offsets[n]={}
+ for _,f in ipairs(mono_class_enumFields(classes[n]) or {}) do C.offsets[n][f.name]=f.offset end
+end
+local function offset(c,f)
+ local v=C.offsets[c][f]; if type(v)~='number' then error('Missing field '..c..'.'..f) end; return v
+end
+local domains=mono_enumDomains() or {}
+local slot
+for _,d in ipairs(domains) do
+ local ok,a=pcall(mono_class_getStaticFieldAddress,d,classes.GameCtrl)
+ if ok and a and a~=0 then
+  a=a+offset('GameCtrl','instance')
+  local g=readPointer(a)
+  if g and g~=0 and readPointer(g+offset('GameCtrl','data')) then slot=a; break end
+ end
+end
+if not slot then error('GameCtrl.instance unavailable; load a save first') end
+local al=getAddressList()
+local G,D,P=C.offsets.GameCtrl,C.offsets.Data,C.offsets.PlayerCtrl
+local function ptr(a) if not a or a==0 then return nil end local p=readPointer(a); if p and p~=0 then return p end end
+-- Headers are navigation only. Do not bind a group click to its children.
+local headerIds={2,8,15,27,21}
+local function blockHeader() return false end
+for _,id in ipairs(headerIds) do
+ local h=assert(al.getMemoryRecordByID(id),'Missing section')
+ assert(h.IsGroupHeader,'Expected a group header')
+ if h.Active then h.Active=false end
+ h.OnActivate=blockHeader
+ h.Collapsed=false
+end
+C.completed={}
+local function tick()
+ -- Clear successful one-shot commands on the next UI tick.
+ if next(C.completed) then
+  for id in pairs(C.completed) do
+   local m=al.getMemoryRecordByID(id)
+   if m and m.Active then m.Active=false end
+   C.completed[id]=nil
+  end
+ end
+ if getOpenedProcessID()~=C.pid or getProcessIDFromProcessName('Corn Kidz 64.exe')~=C.pid then C.timer.Enabled=false; return end
+ local g=ptr(slot); if not g then return end
+ local d=ptr(g+G.data); local p=ptr(g+G.plCS)
+ if C.flags.god and d then local hp=readInteger(d+D.maxHP); if hp and hp&gt;0 and hp&lt;=1000 then writeInteger(g+G.HP,hp) end end
+ if C.flags.air then writeFloat(g+G.air,8) end
+ if p and C.flags.god and readBytes(g+G.bPause,1)==0 then
+  local state=readInteger(p+P.plState)
+  if state==0 or state==32 or state==10 then
+   local ht=readInteger(p+P.hurtTimer)
+   if ht and ht&gt;=0 and ht&lt;2 then writeInteger(p+P.hurtTimer,2) end
+  end
+ end
+ if C.flags.time and d then if C.timeObj~=d or C.timeValue==nil then C.timeObj=d; C.timeValue=readInteger(d+D.gameTime) end; if C.timeValue then writeInteger(d+D.gameTime,C.timeValue) end else C.timeValue=nil end
+end
+for _,f in ipairs({'plState','hurtTimer'}) do offset('PlayerCtrl',f) end
+offset('GameCtrl','bPause')
+-- CK64 0.9.2. Windows x64 Mono, PlayerCtrl.Run, State.norm only.
+local pack=string.pack
+local function bytes(addr,n)
+ local t=readBytes(addr,n,true)
+ assert(t and #t==n,'Incomplete JIT read')
+ local chunks={}
+ for i=1,n,128 do chunks[#chunks+1]=string.char(table.unpack(t,i,math.min(i+127,n))) end
+ return table.concat(chunks)
+end
+local function put(a,s)
+ writeBytes(a,{s:byte(1,#s)})
+ assert(bytes(a,#s)==s,'JIT write failed')
+end
+local function checkPID()
+ assert(getOpenedProcessID()==pid and getProcessIDFromProcessName('Corn Kidz 64.exe')==pid,'Wrong process. Reattach to the original game.')
+end
+local function info()
+ checkPID()
+ local m=mono_class_findMethod(classes.PlayerCtrl,'Run')
+ assert(m and m~=0,'PlayerCtrl.Run missing')
+ local addr=mono_compile_method(m)
+ assert(addr and addr~=0,'Run did not compile')
+ local j=mono_getJitInfo(addr)
+ assert(j and j.method==m and j.code_start==addr and j.code_size&gt;64 and j.code_size&lt;2000000,'Unexpected Mono JIT range')
+ return addr,j.code_size
+end
+local function scan(report,live)
+ local base,n=info()
+ local s=bytes(base,n)
+ if live then
+  assert(live.base==base and live.n==n,'Run changed')
+  -- Reconstruct the unmodified snapshot in Lua only.
+  for key in pairs(live.active) do
+   for _,x in ipairs(live[key]) do
+    local i=x.a-base
+    assert(s:sub(i+1,i+#x.new)==x.new,'Unexpected live patch')
+    s=s:sub(1,i)..x.old..s:sub(i+#x.old+1)
+   end
+  end
+  print('CK64 diagnostics: original bytes reconstructed in a local copy')
+ end
+ local function disp(name) return pack('&lt;I4',offset('PlayerCtrl',name)) end
+ local function find(name,i,last)
+  local k=s:find(disp(name),math.max(1,i),true)
+  if k and k&lt;=last then return k end
+ end
+ local matches={}
+ local pos=1
+ while true do
+  local t=find('onFloorTimer',pos,n)
+  if not t then break end
+  pos=t+4
+  local floor=find('bOnFloor',t-40,t-1)
+  local down=floor and find('Adown',floor-48,floor-1)
+  local slip=find('slipTimer',t+4,t+36)
+  local vel=slip and find('yVel',slip+4,slip+96)
+  local count=vel and find('jumpNum',vel+4,vel+40)
+  if down and count then matches[#matches+1]={t,slip,vel,count} end
+ end
+ if report then print(('CK64 Run: %d bytes, jump candidates: %d'):format(n,#matches)) end
+ if report and #matches~=1 then
+  local start=1
+  for k=1,6 do
+   local c=find('jumpNum',start,n)
+   if not c then break end
+   local j=math.max(1,c-160)
+   print(('Run +%X near jumpNum: '):format(j-1)..(s:sub(j,c+24):gsub('.',function(x) return string.format('%02X ',x:byte()) end)))
+   start=c+64
+  end
+ end
+ assert(#matches==1,'Expected one normal jump block. No change.')
+ local t,slip,v,count=table.unpack(matches[1])
+ if report then
+  local raw=s:sub(t-48,math.min(n,count+700))
+  print('CK64 Run offset '..string.format('%X',t-49)..' / hex: '..(raw:gsub('.',function(c) return string.format('%02X ',c:byte()) end)))
+ end
+ local plan={base=base,n=n,active={}}
+ local function site(i,len)
+  return {a=base+i-1,old=s:sub(i,i+len-1)}
+ end
+ -- Mono may emit cmp [this+timer],-4 or load timer then cmp reg,-4.
+ local i=t+4
+ if s:byte(t-2)==0x83 and (s:byte(t-1)&amp;0xF8)==0xB8 then
+  -- immediate follows disp32
+ elseif (s:byte(t-2)==0x8B or (s:byte(t-2)==0x63 and s:byte(t-3)==0x48))
+   and (s:byte(t-1)&amp;0xC0)==0x80 then
+  if s:byte(i)&gt;=0x40 and s:byte(i)&lt;=0x4F then i=i+1 end
+  if s:byte(i)==0x83 and s:byte(i+1)==0xF8+((s:byte(t-1)&gt;&gt;3)&amp;7) then i=i+2
+  else i=0 end
+ else i=0 end
+ if i&gt;0 then
+  local cond=({[0xFC]=0x7E,[0xFD]=0x7C})[s:byte(i)]
+  local b=i+1
+  local len,dest
+  if cond and s:byte(b)==cond then
+   len=2; dest=b+2+string.unpack('&lt;i1',s,b+1)
+  elseif cond and s:byte(b)==15 and s:byte(b+1)==cond+16 then
+   len=6; dest=b+6+string.unpack('&lt;i4',s,b+2)
+  end
+  if len and b+len&lt;slip and dest&gt;count and dest&lt;=math.min(n,count+4096) then
+   plan.airjump={site(b,len)}
+   plan.airjump[1].new=len==2 and string.char(0x66,0x90) or string.char(0x66,15,31,68,0,0)
+   plan.stop=dest
+  end
+ end
+ -- Redirect individual float loads. Never overwrite shared Mono constants.
+ local function impulse(v,value)
+  if s:byte(v-2)~=0x11 or s:byte(v-3)~=15 or (s:byte(v-1)&amp;0xC0)~=128 then return end
+  local store=v-4
+  if s:byte(store)&gt;=64 and s:byte(store)&lt;=79 then store=store-1 end
+  if s:byte(store)~=0xF3 then return end
+  local xmm=(s:byte(v-1)&amp;56)
+  for k=store-8,math.max(1,store-32),-1 do
+   local direct=k==store-8 and s:byte(k+3)==5+xmm
+   -- MOVSS xmm0, [rip+disp32], CVTSS2SD, reload this, CVTSD2SS xmm5, MOVSS [rax+yVel], xmm5
+   local via5=k==store-23 and s:byte(k+3)==5 and s:byte(v-1)==0xA8
+    and s:sub(k+8,k+14)==string.char(0xF3,15,90,192,72,139,133)
+    and s:sub(k+19,k+22)==string.char(0xF2,15,90,232)
+   if (direct or via5) and s:sub(k,k+2)==string.char(0xF3,15,16) then
+    local lit=base+k-1+8+string.unpack('&lt;i4',s,k+4)
+    local f=readFloat(lit)
+    if f and pack('&lt;f',f)==pack('&lt;f',value) then
+     local a=site(k+4,4); a.value=value; return a
+    end
+   end
+  end
+ end
+ local v2=find('yVel',count+4,plan.stop and plan.stop-1 or math.min(n,count+1200))
+ local first=impulse(v,0.23)
+ local spin=v2 and impulse(v2,0.24)
+ if first and spin then plan.height={first,spin} end
+ if report then print('CK64 normal jump: gate='..tostring(plan.airjump~=nil)..', impulse pair='..tostring(plan.height~=nil)) end
+ return plan
+end
+local plan
+local function transact(list,on)
+ checkPID()
+ pause()
+ local changed={}
+ local ok,msg=pcall(function()
+  for _,x in ipairs(list) do
+   assert(bytes(x.a,#x.old)==(on and x.old or x.new),'JIT bytes changed. Refusing overwrite.')
+  end
+  for _,x in ipairs(list) do
+   changed[#changed+1]=x
+   put(x.a,on and x.new or x.old)
+  end
+ end)
+ if not ok then
+  for _,x in ipairs(changed) do
+   if not pcall(put,x.a,on and x.old or x.new) then msg='Rollback failed. Restart game.' end
+  end
+ end
+ unpause()
+ if not ok then error(msg) end
+end
+function C.jump(key,on)
+ if not on and not (plan and plan.active[key]) then return end
+ if not on and getProcessIDFromProcessName('Corn Kidz 64.exe')~=pid then plan=nil; return end
+ if not plan or not next(plan.active) then plan=scan(false) end
+ local a,n=info()
+ assert(a==plan.base and n==plan.n,'Mono code changed. Restart game.')
+ local list=assert(plan[key],'Unsupported JIT layout. Run JIT diagnostics.')
+ if on then
+  assert(not plan.active[key],'Already enabled')
+  if key=='height' then
+   local factor=tonumber(inputQuery('CK64','Jump impulse multiplier (0.5 to 3.0)','1.5'))
+   assert(factor and factor&gt;=0.5 and factor&lt;=3,'Cancelled or invalid factor')
+   checkPID()
+   local mem=allocateMemory(16,a)
+   assert(mem and mem~=0,'Cannot allocate nearby jump values')
+   local ok,msg=pcall(function()
+    for i,x in ipairs(list) do
+     local addr=mem+4*(i-1)
+     x.new=pack('&lt;i4',addr-x.a-4)
+     put(addr,pack('&lt;f',x.value*factor))
+    end
+   end)
+   if not ok then deAlloc(mem); error(msg) end
+   plan.mem=mem
+  end
+ end
+ local ok,msg=pcall(transact,list,on)
+ if not ok then
+  if on and key=='height' and not tostring(msg):find('Rollback failed') then deAlloc(plan.mem); plan.mem=nil end
+  error(msg)
+ end
+ plan.active[key]=on or nil
+ if not on and key=='height' then deAlloc(plan.mem); plan.mem=nil end
+ if not next(plan.active) then plan=nil end
+end
+function C.diagnose()
+ scan(true,plan)
+end
+
+offset('Data','gameTime')
+function C.editTime()
+ checkPID()
+ local function dataPtr()
+  local g=ptr(slot)
+  return g and ptr(g+G.data)
+ end
+ local d=assert(dataPtr(),'Load a save first')
+ local addr=d+D.gameTime
+ local ticks=readInteger(addr)
+ assert(ticks and ticks&gt;=0 and ticks&lt;=2147483647,'Invalid timer')
+ local t=math.floor(ticks/30)
+ local old=('%02d:%02d:%02d'):format(t//3600,t//60%60,t%60)
+ local answer=inputQuery('Game time','HH:MM:SS (saved with your progress)',old)
+ if not answer or answer==old then return end
+ local h,m,s=answer:match('^(%d+):(%d%d):(%d%d)$')
+ assert(h and tonumber(m)&lt;60 and tonumber(s)&lt;60 and #h&lt;=5,'Expected HH:MM:SS')
+ local v=(tonumber(h)*3600+tonumber(m)*60+tonumber(s))*30
+ assert(v&lt;=2147483647,'Time exceeds Int32 range')
+ checkPID()
+ assert(dataPtr()==d,'Save changed. Try again.')
+ assert(writeInteger(addr,v),'Timer write failed')
+ if C.flags.time then C.timeObj=d; C.timeValue=v end
+end
+-- Progress editors. Only the live counters change, never collection flags.
+offset('GameCtrl','HP')
+for _,name in ipairs({'itemTotal','currentLvl','screwTotal','totalDeaths','HPupTotal','maxHP'}) do offset('Data',name) end
+local thresholds={0,70,140,200,300,360}
+local function levelFor(xp)
+ for level=6,1,-1 do if xp&gt;=thresholds[level] then return level end end
+end
+local edits={
+ [16]={'itemTotal','XP',0,360,'Updates your level automatically. Pickup flags stay unchanged.'},
+ [17]={'screwTotal','Void Screws',0,11,'Sets unspent screws. Does not collect items or unlock doors.'},
+ [18]={'HPupTotal','Health Caps',0,5,'Sets the counter only. Five caps may trigger an upgrade in World 00.'},
+ [19]={'currentLvl','Level',1,6,'Changing level sets XP to its minimum (0, 70, 140, 200, 300, 360).'},
+ [20]={'totalDeaths','Total Deaths',0,99999,'Edits the death statistic only. No effect on health or checkpoints.'}
+}
+function C.edit(id)
+ checkPID()
+ local spec=assert(edits[id])
+ local field,title,lo,hi,hint=table.unpack(spec)
+ local g=assert(ptr(slot),'Load a save first')
+ local d=assert(ptr(g+G.data),'No save data')
+ local old,values,keys={},{},{}
+ local function take(key)
+  local v=readInteger(d+D[key])
+  assert(v and v&gt;=0 and v&lt;=2147483647,'Cannot read '..key)
+  old[key]=v;keys[#keys+1]=key
+ end
+ take(field)
+ if id==16 then take('currentLvl') elseif id==19 then take('itemTotal') elseif id==18 then take('maxHP') end
+ local bounds=('%d-%d'):format(lo,hi)
+ local label='Enter a whole number ('..bounds..'). '..hint
+ local value
+ repeat
+  local answer=inputQuery('Edit '..title,label,tostring(old[field]))
+  if not answer then return end
+  local digits=answer:match('^%s*(%d+)%s*$')
+  value=digits and tonumber(digits)
+  if not value or value&lt;lo or value&gt;hi then
+   label='Invalid input. Use '..bounds..' (whole numbers only). '..hint
+   value=nil
+  end
+ until value
+ if value==old[field] then return end
+ values[field]=value
+ if id==16 then values.currentLvl=levelFor(value)
+ elseif id==19 then values.itemTotal=thresholds[value] end
+ checkPID()
+ local changed={}
+ pause()
+ local ok,msg=pcall(function()
+  assert(ptr(slot)==g and ptr(g+G.data)==d,'Save changed. Try again.')
+  for _,key in ipairs(keys) do
+   assert(readInteger(d+D[key])==old[key],'Progress changed. Reopen the editor.')
+  end
+  for _,key in ipairs(keys) do
+   local v=values[key]
+   if v~=nil and v~=old[key] then
+    changed[#changed+1]=key
+    local a=d+D[key]
+    assert(writeInteger(a,v) and readInteger(a)==v,'Could not verify '..key)
+   end
+  end
+ end)
+ if not ok then
+  for i=#changed,1,-1 do
+   local key=changed[i]
+   local restored=pcall(function()
+    local a=d+D[key]
+    if readInteger(a)~=old[key] then writeInteger(a,old[key]) end
+    assert(readInteger(a)==old[key])
+   end)
+   if not restored then msg='Could not restore '..key..'. Reload without saving.' end
+  end
+ end
+ unpause()
+ if not ok then error(msg) end
+end
+C.timer=createTimer(nil,false); C.timer.Interval=5
+C.timer.OnTimer=function() local ok,err=pcall(tick); if not ok then C.timer.Enabled=false; print('CK64: '..tostring(err)) end end
+CK64=C; C.timer.Enabled=true
+
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if CK64 then
+ CK64.jump('height',false)
+ CK64.jump('airjump',false)
+ local al=getAddressList()
+ for _,id in ipairs({10,9,5,4,23,16,17,18,19,20,26}) do
+  local m=al.getMemoryRecordByID(id)
+  if m and m.Active then m.Active=false end
+ end
+ CK64.timer.destroy()
+ CK64=nil
+end
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+  </CheatEntries>
+</CheatTable>
