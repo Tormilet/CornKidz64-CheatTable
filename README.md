@@ -8,7 +8,31 @@ The actual table is readable XML with embedded Lua. No trainer executable is dis
 Back up your save, start the Windows x64 game, load a save, open the CT in Cheat Engine from its official distribution, inspect scripts, and activate the root entry. Enable only needed features. Disable them before closing the game or switching processes. Do not use alongside other memory patches. If restoration fails, restart the game without saving.
 
 ## Features
-God Mode (HP refill and limited hurt timer protection); Infinite Oxygen; Infinite Air Jumps (normal jump path); Jump Impulse Multiplier (0.5–3x); XP (0–360); unspent Void Screws (0–11); Health Caps (0–5); Level (1–6); deaths (0–99999); Freeze Game Time; Edit Game Time (HH:MM:SS). Counter edits do not mark individual pickups collected. XP and level are coupled. God Mode is not guaranteed to prevent scripted deaths.
+
+The following groups and entries match the names and order displayed in Cheat Engine.
+
+### Player
+- **God Mode (Infinite Health)** — Refills health and provides limited damage protection.
+- **Infinite Oxygen** — Maintains the player's oxygen supply.
+
+### Movement
+- **Infinite Air Jumps** — Allows repeated jumps in mid-air through the normal jump path.
+- **Jump Impulse Multiplier (0.5x - 3x)** — Adjusts the strength of the jump impulse.
+
+### Collectibles & Upgrades
+- **Edit XP (0-360)** — Changes the experience counter.
+- **Edit Void Screws (0-11)** — Changes the number of unspent Void Screws.
+- **Edit Health Caps (0-5)** — Changes the Health Caps counter.
+
+### Progress & Statistics
+- **Edit Level (1-6)** — Sets the player level and adjusts XP accordingly.
+- **Edit Total Deaths (0-99999)** — Changes the recorded death count.
+
+### Play Time
+- **Freeze Game Time** — Stops the accumulated playtime counter.
+- **Edit Game Time (HH:MM:SS)** — Sets the accumulated playtime.
+
+> **Note:** Counter edits do not mark individual collectibles as collected. XP and level are coupled. God Mode is not guaranteed to prevent scripted deaths.
 
 ## Verify the download
 Compare `Get-FileHash .\CornKidz64_Enhanced_v0.9.2.CT -Algorithm SHA256` in PowerShell with SHA256SUMS.txt. A hash identifies bytes, not safety. Review the XML before executing. No antivirus exclusions are required by the table itself.
