@@ -40,4 +40,7 @@ Compare `Get-FileHash .\CornKidz64_Enhanced_v0.9.2.CT -Algorithm SHA256` in Powe
 Compatibility with the current game and Cheat Engine is not independently established in this review. No affiliation with the developer or Valve. License pending author/provenance confirmation; public source visibility alone is not an open-source license.
 
 ## Download
-[Download the CT file](https://raw.githubusercontent.com/Tormilet/CornKidz64-CheatTable/main/CornKidz64_Enhanced_v0.9.2.CT). The maintainer reports prior gameplay testing and approves publication. Independent runtime verification and VirusTotal scanning remain pending. See the security review for known limitations.
+[Download the CT file](https://raw.githubusercontent.com/Tormilet/CornKidz64-CheatTable/main/CornKidz64_Enhanced_v0.9.2.CT). The maintainer reports prior gameplay testing and approves publication. Independent runtime verification remains pending. A VirusTotal report link is available below. See the security review for known limitations.
+
+## VirusTotal report
+[View the report for the published SHA-256](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33). The maintainer supplied this link; the detection count has not been independently verified here. Antivirus results do not guarantee safety.
