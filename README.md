@@ -1,6 +1,6 @@
 # Corn Kidz 64 Cheat Table
 
-Unofficial community project for local single-player experimentation. AI-assisted development. **Release candidate preparation: original v0.9.2, not a validated v1.0.0 release.**
+Unofficial community project for local single-player experimentation. AI-assisted development. **Public version 1.0.0: maintainer-tested original v0.9.2 table, unchanged. The internal version label remains v0.9.2.**
 
 The actual table is readable XML with embedded Lua. No trainer executable is distributed. See [security review](docs/SECURITY_AUDIT.md) and [test status](docs/TEST_REPORT.md).
 
@@ -14,3 +14,6 @@ God Mode (HP refill and limited hurt timer protection); Infinite Oxygen; Infinit
 Compare `Get-FileHash .\CornKidz64_Enhanced_v0.9.2.CT -Algorithm SHA256` in PowerShell with SHA256SUMS.txt. A hash identifies bytes, not safety. Review the XML before executing. No antivirus exclusions are required by the table itself.
 
 Compatibility with the current game and Cheat Engine is not independently established in this review. No affiliation with the developer or Valve. License pending author/provenance confirmation; public source visibility alone is not an open-source license.
+
+## Download
+[Download the CT file](https://raw.githubusercontent.com/Tormilet/CornKidz64-CheatTable/main/CornKidz64_Enhanced_v0.9.2.CT). The maintainer reports prior gameplay testing and approves publication. Independent runtime verification and VirusTotal scanning remain pending. See the security review for known limitations.
