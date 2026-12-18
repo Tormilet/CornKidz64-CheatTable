@@ -9,9 +9,9 @@ Intentional sensitive operations: openProcess targets Corn Kidz 64.exe by name; 
 - Timer writes lack comprehensive scene/save lifetime checks; HP/oxygen refill is not universal invulnerability.
 - EditTime lacks the transactional readback/rollback used for other counters.
 - Root disable can abort on a failed jump restoration before timer cleanup. Restart game if restoration fails.
-- Runtime behavior, dependency trust, network/process monitoring and antivirus scan not tested here. No claim of 100% safety.
+- Runtime behavior, dependency trust, network/process monitoring and independent antivirus scanning not performed here. No claim of 100% safety.
 
 No scripts executed during review. Original table preserved byte-for-byte; no untested fixes silently introduced.
 
 ## VirusTotal report
-[View the report for the published SHA-256](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33). The maintainer supplied this link; the detection count has not been independently verified here. Antivirus results do not guarantee safety.
+[View the report for the published SHA-256](https://www.virustotal.com/gui/file/7868f9d537cc22fb6ca4ef89926b7e212646099d54f6511842da9126eb908a33). The maintainer-provided screenshot dated December 18, 2026 shows 0/60 detections for the matching SHA-256. The live report was not independently retrieved. Antivirus results do not guarantee safety.
